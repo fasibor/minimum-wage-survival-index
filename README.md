@@ -18,11 +18,12 @@ The analysis combines data cleaning, normalization, exploratory data analysis (E
 ## Survival Index Definition
 
 The **Survival Index** is calculated as:
-
+ ```text
 Survival Index = Monthly Minimum Wage (USD)
-----------------------------
-Estimated Monthly Cost of Living (USD)
+                ----------------------------
+                Estimated Monthly Cost of Living (USD)
 
+ ```
 
 ### Interpretation
 
